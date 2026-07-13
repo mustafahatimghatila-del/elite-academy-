@@ -1,2 +1,2 @@
-# elite-academy-
+# elite-academy
 My Tuition Website 
